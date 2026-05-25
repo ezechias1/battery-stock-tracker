@@ -13,14 +13,14 @@ export function DashboardPage() {
 
   return (
     <>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
-        <div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 16, flexWrap: 'wrap', marginBottom: 16 }}>
+        <div style={{ flex: '1 1 auto', minWidth: 0 }}>
           <h1 className="page-title">Dashboard</h1>
-          <p className="page-subtitle">Today's snapshot.</p>
+          <p className="page-subtitle" style={{ marginBottom: 0 }}>Today's snapshot.</p>
         </div>
-        <div style={{ display: 'flex', gap: 10 }}>
-          <Link to="/sale" className="btn-primary">+ Record Sale</Link>
-          <Link to="/intake" className="btn-primary" style={{ background: 'var(--success)' }}>+ Add Intake</Link>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+          <Link to="/sale" className="btn-primary" style={{ whiteSpace: 'nowrap' }}>+ Record Sale</Link>
+          <Link to="/intake" className="btn-primary" style={{ background: 'var(--success)', whiteSpace: 'nowrap' }}>+ Add Intake</Link>
         </div>
       </div>
 
